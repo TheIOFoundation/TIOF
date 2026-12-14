@@ -157,7 +157,7 @@ The following are the official definitions to be used when describing or referen
 When describing The IO Foundation, please use these official descriptions.
 {% endhint %}
 
-#### Full version
+##### Full version
 
 The IO Foundation (TIOF) is a global for-impact NGO advocating for Data-Centric Digital Rights. Born from a fundamental concern about the state of technology in the world, its mission is to `Promote, protect and provide solutions for Data-Centric Digital Rights`, thus enabling the implementation of better and safer digital societies.
 
@@ -165,15 +165,15 @@ As data becomes an increasingly powerful economic, political, and social force, 
 
 Following its vision of `A world where Human Rights and Digital Rights are one and the same`, TIOF aims to raise awareness of the importance of Data-Centric Digital Rights in collaboration with all stakeholders ranging from programmers, bodies of governance, civil society and corporate.
 
-#### Mini version (under 300 characters)
+##### Mini version (under 300 characters)
 
 The IO Foundation (TIOF) is a global for-impact NGO advocating for Data-Centric Digital Rights to establish a more solid approach to Rights from a technical standards perspective and to raise awareness on the critical role of programmers as the Next Generation of Human and Digital Rights defenders.
 
-#### Micro version (under 160 characters)
+##### Micro version (under 160 characters)
 
 TIOF is a for-impact NGO advocating for Data-Centric Digital Rights aiming to establish a more solid approach to Rights from a technical standards perspective.
 
-#### Nano version (under 100 characters)
+##### Nano version (under 100 characters)
 
 The IO Foundation is a global for-impact NGO advocating for Data-Centric Digital Rights (DCDR).
 
@@ -181,22 +181,11 @@ The IO Foundation is a global for-impact NGO advocating for Data-Centric Digital
 
 The following are the official logos for The IO Foundation.
 
-|                                                            |                                                                                           |                                                                                          |
-| ---------------------------------------------------------- | ----------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
-| <p><strong>TIOF</strong><br><strong>Full Logo</strong></p> | ![](<../../.gitbook/assets/\[TIOF] Comms \[P] Full Logo TIOF FC T HiRes ENG v1.6.png>)    | ![](<../../.gitbook/assets/\[TIOF] Comms \[P] Full Logo TIOF W Grey HiRes ENG v1.6.png>) |
-| <p><strong>TIOF</strong><br><strong>Hex Logo</strong></p>  | ![](<../../.gitbook/assets/\[TIOF] Comms \[P] Hex Logo TIOF FC T HiRes XXX v1.6 (1).png>) | ![](<../../.gitbook/assets/\[TIOF] Comms \[P] Hex Logo TIOF W Grey HiRes XXX v1.6.png>)  |
-| **Format**                                                 | Full Color                                                                                | White Variant                                                                            |
-| **Usage**                                                  | General use.                                                                              | Monochromatic or dark backgrounds.                                                       |
+<table data-card-size="large" data-view="cards"><thead><tr><th></th><th></th><th></th><th></th><th data-hidden data-card-cover data-type="image">Cover image</th></tr></thead><tbody><tr><td><strong>TIOF Full Logo</strong></td><td><strong>Format:</strong> Full Color</td><td><strong>Usage:</strong> General use.<br></td><td><a href="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/the-io-foundation.png" class="button primary small" data-icon="arrow-down-to-line">Download PNG</a><a href="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/the-io-foundation.svg" class="button primary small" data-icon="arrow-down-to-line">Download SVG</a></td><td><a href="../../.gitbook/assets/[TIOF] Comms [P] 0000-00-00 TIOF Logo Gitbook Card ENG v1.0.png">[TIOF] Comms [P] 0000-00-00 TIOF Logo Gitbook Card ENG v1.0.png</a></td></tr><tr><td><strong>TIOF Full Logo</strong></td><td><strong>Format:</strong> White Variant</td><td><strong>Usage:</strong> Monochromatic or dark backgrounds.</td><td><a href="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/the-io-foundation-dark.png" class="button primary small" data-icon="arrow-down-to-line">Download PNG</a><a href="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/the-io-foundation-dark.svg" class="button primary small" data-icon="arrow-down-to-line">Download SVG</a></td><td data-object-fit="contain"><a href="../../.gitbook/assets/[TIOF] Comms [P] Full Logo TIOF W T HiRes ENG v1.6.png">[TIOF] Comms [P] Full Logo TIOF W T HiRes ENG v1.6.png</a></td></tr><tr><td><strong>TIOF Hex Logo</strong></td><td><strong>Format:</strong> Full Color</td><td><strong>Usage:</strong> General use.<br></td><td><a href="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/the-io-foundation-wordmark-light.png" class="button primary small" data-icon="arrow-down-to-line">Download PNG</a><a href="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/the-io-foundation-wordmark-light.svg" class="button primary small" data-icon="arrow-down-to-line">Download SVG</a></td><td data-object-fit="contain"><a href="../../.gitbook/assets/Folder.jpg">Folder.jpg</a></td></tr><tr><td><strong>TIOF Hex Logo</strong></td><td><strong>Format:</strong> White Variant</td><td><strong>Usage:</strong> Monochromatic or dark backgrounds.</td><td><a href="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/the-io-foundation-wordmark-dark.png" class="button primary small" data-icon="arrow-down-to-line">Download PNG</a><a href="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/the-io-foundation-wordmark-dark.svg" class="button primary small" data-icon="arrow-down-to-line">Download SVG</a></td><td data-object-fit="contain"><a href="../../.gitbook/assets/image (4).png">image (4).png</a></td></tr></tbody></table>
 
 {% hint style="info" %}
 For more information, please refer to [TIOF's Branding Guidelines](https://tiof.click/BrandingKit).
 {% endhint %}
-
-{% hint style="success" %}
-**All logos are available for download in** [**TIOF's Media Package**](https://tiof.raindrop.page/media-kit-28083641)**.**
-{% endhint %}
-
-<table data-card-size="large" data-view="cards"><thead><tr><th></th><th></th><th></th><th></th><th data-hidden data-card-cover data-type="image">Cover image</th></tr></thead><tbody><tr><td><strong>TIOF Full Logo</strong></td><td><strong>Format:</strong> Full Color</td><td><strong>Usage:</strong> General use.<br></td><td><a href="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/the-io-foundation.png" class="button primary small" data-icon="arrow-down-to-line">Download PNG</a><a href="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/the-io-foundation.svg" class="button primary small" data-icon="arrow-down-to-line">Download SVG</a></td><td><a href="../../.gitbook/assets/[TIOF] Comms [P] 0000-00-00 TIOF Logo Gitbook Card ENG v1.0.png">[TIOF] Comms [P] 0000-00-00 TIOF Logo Gitbook Card ENG v1.0.png</a></td></tr><tr><td><strong>TIOF Full Logo</strong></td><td><strong>Format:</strong> White Variant</td><td><strong>Usage:</strong> Monochromatic or dark backgrounds.</td><td><a href="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/the-io-foundation-dark.png" class="button primary small" data-icon="arrow-down-to-line">Download PNG</a><a href="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/the-io-foundation-dark.svg" class="button primary small" data-icon="arrow-down-to-line">Download SVG</a></td><td data-object-fit="contain"><a href="../../.gitbook/assets/[TIOF] Comms [P] Full Logo TIOF W T HiRes ENG v1.6.png">[TIOF] Comms [P] Full Logo TIOF W T HiRes ENG v1.6.png</a></td></tr><tr><td><strong>TIOF Hex Logo</strong></td><td><strong>Format:</strong> Full Color</td><td><strong>Usage:</strong> General use.<br></td><td><a href="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/the-io-foundation-wordmark-light.png" class="button primary small" data-icon="arrow-down-to-line">Download PNG</a><a href="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/the-io-foundation-wordmark-light.svg" class="button primary small" data-icon="arrow-down-to-line">Download SVG</a></td><td data-object-fit="contain"><a href="../../.gitbook/assets/Folder.jpg">Folder.jpg</a></td></tr><tr><td><strong>TIOF Hex Logo</strong></td><td><strong>Format:</strong> White Variant</td><td><strong>Usage:</strong> Monochromatic or dark backgrounds.</td><td><a href="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/the-io-foundation-wordmark-dark.png" class="button primary small" data-icon="arrow-down-to-line">Download PNG</a><a href="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/the-io-foundation-wordmark-dark.svg" class="button primary small" data-icon="arrow-down-to-line">Download SVG</a></td><td data-object-fit="contain"><a href="../../.gitbook/assets/image (4).png">image (4).png</a></td></tr></tbody></table>
 
 ### Fonts (typeface)
 
