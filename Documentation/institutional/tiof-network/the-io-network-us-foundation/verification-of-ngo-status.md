@@ -15,7 +15,7 @@ icon: file-certificate
 {% tab title="Share this page" %}
 Use this QR Code to quickly share this page.
 
-<figure><img src="../../../.gitbook/assets/TIOFUSVerificationofNGOstatus_4096x4096.png" alt="" width="375"><figcaption><p>QR Code of this page</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/TIOFUSVerificationofNGOstatus_4096x4096.png" alt="" width="375"><figcaption><p>QR Code of this page</p></figcaption></figure>
 {% endtab %}
 {% endtabs %}
 
@@ -56,7 +56,7 @@ This document provides methods to verify the legal nonprofit status of The IO Ne
 2. The organization being _Exempt_ of taxation<br>
 {% endhint %}
 
-{% file src="../../../.gitbook/assets/[TION-US] Legal [I] 2024-07-10 IRS State Notice 501(c)(3) ENG v1.0.pdf" %}
+{% file src="../../../../.gitbook/assets/[TION-US] Legal [I] 2024-07-10 IRS State Notice 501(c)(3) ENG v1.0.pdf" %}
 IRS Notice for positive determination of 501(c)3 status
 {% endfile %}
 

@@ -4,7 +4,7 @@ hidden: true
 noIndex: true
 icon: money-bill-transfer
 cover: >-
-  ../../../.gitbook/assets/[TIOF] Comms [P] 0000-00-00 TIOF - Page Header
+  ../../../../.gitbook/assets/[TIOF] Comms [P] 0000-00-00 TIOF - Page Header
   Refunds XXX v1.0.png
 coverY: 0
 layout:
@@ -12,6 +12,7 @@ layout:
   cover:
     visible: true
     size: hero
+    mask: none
   title:
     visible: true
   description:
@@ -27,6 +28,8 @@ layout:
   tags:
     visible: true
   actions:
+    visible: true
+  anchors:
     visible: true
 ---
 

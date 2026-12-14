@@ -2,8 +2,8 @@
 description: Discover what did The IO Foundation work on during Seasons 2020.
 icon: pagelines
 cover: >-
-  ../../.gitbook/assets/[TIOF] Comms [P] 0000-00-00 TIOF Page Header Season XXX
-  v1.4.png
+  ../../../.gitbook/assets/[TIOF] Comms [P] 0000-00-00 TIOF Page Header Season
+  XXX v1.4.png
 coverY: 0
 layout:
   width: default
@@ -43,7 +43,7 @@ layout:
 {% tab title="Share this page" %}
 Use this QR Code to quickly share this page.
 
-<figure><img src="../../.gitbook/assets/[TIOF] Comms [P] 0000-00-00 TIOF QR Code Season 2020 XXX v1.0.png" alt="" width="188"><figcaption><p>QR Code of this page</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/[TIOF] Comms [P] 0000-00-00 TIOF QR Code Season 2020 XXX v1.0.png" alt="" width="188"><figcaption><p>QR Code of this page</p></figcaption></figure>
 {% endtab %}
 {% endtabs %}
 

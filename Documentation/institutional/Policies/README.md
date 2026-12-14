@@ -2,14 +2,15 @@
 description: Explore the policies that guide The IO Foundation's advocacy and operations.
 icon: scroll-old
 cover: >-
-  ../../.gitbook/assets/[TIOF] Comms [P] 0000-00-00 TIOF Page Header Governance
-  XXX v1.png
+  ../../../.gitbook/assets/[TIOF] Comms [P] 0000-00-00 TIOF Page Header
+  Governance XXX v1.png
 coverY: 0
 layout:
   width: default
   cover:
     visible: true
     size: hero
+    mask: none
   title:
     visible: true
   description:
@@ -26,6 +27,8 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # Policies
@@ -40,7 +43,7 @@ layout:
 {% tab title="Share this page" %}
 Use this QR Code to quickly share this page.
 
-<figure><img src="../../.gitbook/assets/TIOFTIOFPolicies_4096x4096.png" alt="" width="375"><figcaption><p>QR Code of this page</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/TIOFTIOFPolicies_4096x4096.png" alt="" width="375"><figcaption><p>QR Code of this page</p></figcaption></figure>
 {% endtab %}
 {% endtabs %}
 

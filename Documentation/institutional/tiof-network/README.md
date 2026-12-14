@@ -2,14 +2,15 @@
 description: Discover all about The IO Foundation's network of organizations.
 icon: chart-network
 cover: >-
-  ../../.gitbook/assets/[TIOF] Comms [P] 0000-00-00 TIOF Page Header Governance
-  XXX v1.png
+  ../../../.gitbook/assets/[TIOF] Comms [P] 0000-00-00 TIOF Page Header
+  Governance XXX v1.png
 coverY: 0
 layout:
   width: default
   cover:
     visible: true
     size: hero
+    mask: none
   title:
     visible: true
   description:
@@ -26,6 +27,8 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # The TIOF Network
@@ -40,7 +43,7 @@ layout:
 {% tab title="Share this page" %}
 Use this QR Code to quickly share this page.
 
-<figure><img src="../../.gitbook/assets/TIOFTheTIOFNetworkInfoPage_4096x4096.png" alt="" width="188"><figcaption><p>QR Code of this page</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/TIOFTheTIOFNetworkInfoPage_4096x4096.png" alt="" width="188"><figcaption><p>QR Code of this page</p></figcaption></figure>
 {% endtab %}
 {% endtabs %}
 
@@ -58,5 +61,5 @@ The following is a list of the organizations composing The IO Foundation network
 You can click on the corresponding organization to see all of its information.
 {% endhint %}
 
-<table data-view="cards"><thead><tr><th></th><th></th><th data-hidden data-card-cover data-type="files"></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td>The IO Foundation</td><td>Estonia</td><td><a href="../../.gitbook/assets/[TIOF] Comms [P] Dotted Map EST MedRes XXX v1.0.png">[TIOF] Comms [P] Dotted Map EST MedRes XXX v1.0.png</a></td><td><a href="the-io-foundation-mtue/">the-io-foundation-mtue</a></td></tr><tr><td>The IO Network US</td><td>United States</td><td><a href="../../.gitbook/assets/[TIOF] Comms [P] Dotted Map USA MedRes XXX v1.0 (1).png">[TIOF] Comms [P] Dotted Map USA MedRes XXX v1.0 (1).png</a></td><td><a href="the-io-network-us-foundation/">the-io-network-us-foundation</a></td></tr><tr><td>The IO Network MY</td><td>Malaysia</td><td><a href="../../.gitbook/assets/[TIOF] Comms [P] Dotted Map MYS MedRes XXX v1.0.png">[TIOF] Comms [P] Dotted Map MYS MedRes XXX v1.0.png</a></td><td><a href="the-io-network-my-sdn-bhd/">the-io-network-my-sdn-bhd</a></td></tr></tbody></table>
+<table data-view="cards"><thead><tr><th></th><th></th><th data-hidden data-card-cover data-type="files"></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td>The IO Foundation</td><td>Estonia</td><td><a href="../../../.gitbook/assets/[TIOF] Comms [P] Dotted Map EST MedRes XXX v1.0.png">[TIOF] Comms [P] Dotted Map EST MedRes XXX v1.0.png</a></td><td><a href="the-io-foundation-mtue/">the-io-foundation-mtue</a></td></tr><tr><td>The IO Network US</td><td>United States</td><td><a href="../../../.gitbook/assets/[TIOF] Comms [P] Dotted Map USA MedRes XXX v1.0 (1).png">[TIOF] Comms [P] Dotted Map USA MedRes XXX v1.0 (1).png</a></td><td><a href="the-io-network-us-foundation/">the-io-network-us-foundation</a></td></tr><tr><td>The IO Network MY</td><td>Malaysia</td><td><a href="../../../.gitbook/assets/[TIOF] Comms [P] Dotted Map MYS MedRes XXX v1.0.png">[TIOF] Comms [P] Dotted Map MYS MedRes XXX v1.0.png</a></td><td><a href="the-io-network-my-sdn-bhd/">the-io-network-my-sdn-bhd</a></td></tr></tbody></table>
 

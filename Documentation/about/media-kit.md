@@ -2,8 +2,8 @@
 description: Discover all about The IO Foundation's branding | Version 1.0
 icon: palette
 cover: >-
-  ../.gitbook/assets/[TIOF] Comms [P] 0000-00-00 TIOF Page Header Media Kit XXX
-  v1.0.png
+  ../../.gitbook/assets/[TIOF] Comms [P] 0000-00-00 TIOF Page Header Media Kit
+  XXX v1.0.png
 coverY: 0
 layout:
   width: default
@@ -43,7 +43,7 @@ layout:
 {% tab title="Share this page" %}
 Use this QR Code to quickly share this page.
 
-<figure><img src="../.gitbook/assets/TIOFDocsTIOFsMediaKit_4096x4096.png" alt="" width="375"><figcaption><p>QR Code of this page</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/TIOFDocsTIOFsMediaKit_4096x4096.png" alt="" width="375"><figcaption><p>QR Code of this page</p></figcaption></figure>
 {% endtab %}
 {% endtabs %}
 
@@ -181,12 +181,12 @@ The IO Foundation is a global for-impact NGO advocating for Data-Centric Digital
 
 The following are the official logos for The IO Foundation.
 
-|                                                            |                                                                                         |                                                                                          |
-| ---------------------------------------------------------- | --------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
-| <p><strong>TIOF</strong><br><strong>Full Logo</strong></p> | ![](<../.gitbook/assets/\[TIOF] Comms \[P] Full Logo TIOF FC T HiRes ENG v1.6 (2).png>) | ![](<../.gitbook/assets/\[TIOF] Comms \[P] Full Logo TIOF W Grey HiRes ENG v1.6.png>)    |
-| <p><strong>TIOF</strong><br><strong>Hex Logo</strong></p>  | ![](<../.gitbook/assets/\[TIOF] Comms \[P] Hex Logo TIOF FC T HiRes XXX v1.6.png>)      | ![](<../.gitbook/assets/\[TIOF] Comms \[P] Hex Logo TIOF W Grey HiRes XXX v1.6 (1).png>) |
-| **Format**                                                 | Full Color                                                                              | White Variant                                                                            |
-| **Usage**                                                  | General use.                                                                            | Monochromatic or dark backgrounds.                                                       |
+|                                                            |                                                                                           |                                                                                          |
+| ---------------------------------------------------------- | ----------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| <p><strong>TIOF</strong><br><strong>Full Logo</strong></p> | ![](<../../.gitbook/assets/\[TIOF] Comms \[P] Full Logo TIOF FC T HiRes ENG v1.6.png>)    | ![](<../../.gitbook/assets/\[TIOF] Comms \[P] Full Logo TIOF W Grey HiRes ENG v1.6.png>) |
+| <p><strong>TIOF</strong><br><strong>Hex Logo</strong></p>  | ![](<../../.gitbook/assets/\[TIOF] Comms \[P] Hex Logo TIOF FC T HiRes XXX v1.6 (1).png>) | ![](<../../.gitbook/assets/\[TIOF] Comms \[P] Hex Logo TIOF W Grey HiRes XXX v1.6.png>)  |
+| **Format**                                                 | Full Color                                                                                | White Variant                                                                            |
+| **Usage**                                                  | General use.                                                                              | Monochromatic or dark backgrounds.                                                       |
 
 {% hint style="info" %}
 For more information, please refer to [TIOF's Branding Guidelines](https://tiof.click/BrandingKit).
@@ -195,6 +195,8 @@ For more information, please refer to [TIOF's Branding Guidelines](https://tiof.
 {% hint style="success" %}
 **All logos are available for download in** [**TIOF's Media Package**](https://tiof.raindrop.page/media-kit-28083641)**.**
 {% endhint %}
+
+<table data-card-size="large" data-view="cards"><thead><tr><th></th><th></th><th data-type="image">Cover image</th><th data-hidden data-card-cover data-type="image">Cover image</th></tr></thead><tbody><tr><td><strong>TIOF Full Logo</strong></td><td>Full Color</td><td><a href="../../.gitbook/assets/[TIOF] Comms [P] TIOF Full Logo C T HiRes ENG v1.6 (3).png">[TIOF] Comms [P] TIOF Full Logo C T HiRes ENG v1.6 (3).png</a></td><td><a href="../../.gitbook/assets/[TIOF] Comms [P] 0000-00-00 TIOF Logo Gitbook Card ENG v1.0.png">[TIOF] Comms [P] 0000-00-00 TIOF Logo Gitbook Card ENG v1.0.png</a></td></tr><tr><td><strong>TIOF Full Logo</strong></td><td>White Variant</td><td><a href="../../.gitbook/assets/[TIOF] Comms [P] Full Logo TIOF W T HiRes ENG v1.6.png">[TIOF] Comms [P] Full Logo TIOF W T HiRes ENG v1.6.png</a></td><td data-object-fit="contain"><a href="../../.gitbook/assets/[TIOF] Comms [P] Full Logo TIOF W T HiRes ENG v1.6.png">[TIOF] Comms [P] Full Logo TIOF W T HiRes ENG v1.6.png</a></td></tr><tr><td><strong>TIOF Hex Logo</strong></td><td>Full Color</td><td><a href="../../.gitbook/assets/[TIOF] Comms [P] TIOF Hex Logo C T HiRes XXX v1.6.png">[TIOF] Comms [P] TIOF Hex Logo C T HiRes XXX v1.6.png</a></td><td data-object-fit="contain"><a href="../../.gitbook/assets/[TIOF] Comms [P] Hex Logo TIOF FC T HiRes XXX v1.6 (1).png">[TIOF] Comms [P] Hex Logo TIOF FC T HiRes XXX v1.6 (1).png</a></td></tr><tr><td><strong>TIOF Hex Logo</strong></td><td>White Variant</td><td><a href="../../.gitbook/assets/[TIOF] Comms [P] TIOF Hex Logo W T HiRes XXX v1.6.png">[TIOF] Comms [P] TIOF Hex Logo W T HiRes XXX v1.6.png</a></td><td data-object-fit="contain"><a href="../../.gitbook/assets/image (4).png">image (4).png</a></td></tr></tbody></table>
 
 ### Fonts (typeface)
 
@@ -235,15 +237,15 @@ For more information, please refer to [TIOF's Branding Guidelines](https://tiof.
 
 The following are the official QR Codes to link The IO Foundation's online resources.
 
-|                                                                                |                                                                           |                                                                          |
-| :----------------------------------------------------------------------------: | :-----------------------------------------------------------------------: | :----------------------------------------------------------------------: |
-| ![](<../.gitbook/assets/\[TIOF] Comms \[P] TIOF Website QR Code XXX v2.0.png>) | ![](<../.gitbook/assets/\[TIOF] Comms \[P] Join Us QR Code XXX v1.0.png>) | ![](<../.gitbook/assets/\[TIOF] Comms \[P] Donate QR Code XXX v1.0.png>) |
-|                                  TIOF Website                                  |                                  Join Us                                  |                                  Donate                                  |
+|                                                                                   |                                                                              |                                                                             |
+| :-------------------------------------------------------------------------------: | :--------------------------------------------------------------------------: | :-------------------------------------------------------------------------: |
+| ![](<../../.gitbook/assets/\[TIOF] Comms \[P] TIOF Website QR Code XXX v2.0.png>) | ![](<../../.gitbook/assets/\[TIOF] Comms \[P] Join Us QR Code XXX v1.0.png>) | ![](<../../.gitbook/assets/\[TIOF] Comms \[P] Donate QR Code XXX v1.0.png>) |
+|                                    TIOF Website                                   |                                    Join Us                                   |                                    Donate                                   |
 
-|                                                                                |                                                                              |                                                                                      |
-| :----------------------------------------------------------------------------: | :--------------------------------------------------------------------------: | :----------------------------------------------------------------------------------: |
-| ![](<../.gitbook/assets/\[TIOF] Comms \[P] Hey Big Tech QR Code XXX v1.0.png>) | ![](<../.gitbook/assets/\[TIOF] Comms \[P] Policy CoC QR Code XXX v1.0.png>) | ![](<../.gitbook/assets/\[TIOF] Comms \[P] Dhatham House Rule QR Code XXX v1.0.png>) |
-|                            Hey Big Tech declaration                            |                                Code of Conduct                               |                                   Dhatam House Rule                                  |
+|                                                                                   |                                                                                 |                                                                                         |
+| :-------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------: |
+| ![](<../../.gitbook/assets/\[TIOF] Comms \[P] Hey Big Tech QR Code XXX v1.0.png>) | ![](<../../.gitbook/assets/\[TIOF] Comms \[P] Policy CoC QR Code XXX v1.0.png>) | ![](<../../.gitbook/assets/\[TIOF] Comms \[P] Dhatham House Rule QR Code XXX v1.0.png>) |
+|                              Hey Big Tech declaration                             |                                 Code of Conduct                                 |                                    Dhatam House Rule                                    |
 
 {% hint style="success" %}
 **All QR Codes are available for download in** [**TIOF's Media Package**](https://tiof.click/TIOFPackageMedia)**.**

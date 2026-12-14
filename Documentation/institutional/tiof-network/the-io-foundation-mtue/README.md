@@ -3,7 +3,7 @@ description: >-
   Discover all the basic institutional information about The IO Foundation
   (Estonia).
 cover: >-
-  ../../../.gitbook/assets/[TIOF] Comms [P] 0000-00-00 TIOF Page Header
+  ../../../../.gitbook/assets/[TIOF] Comms [P] 0000-00-00 TIOF Page Header
   Governance XXX v1.png
 coverY: 0
 layout:
@@ -11,6 +11,7 @@ layout:
   cover:
     visible: true
     size: hero
+    mask: none
   title:
     visible: true
   description:
@@ -27,6 +28,8 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # 🇪🇪 The IO Foundation MTÜ
@@ -41,7 +44,7 @@ layout:
 {% tab title="Share this page" %}
 Use this QR Code to quickly share this page.
 
-<figure><img src="../../../.gitbook/assets/TIOFOrganizationInfo_4096x4096.png" alt="" width="188"><figcaption><p>QR Code of this page</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/TIOFOrganizationInfo_4096x4096.png" alt="" width="188"><figcaption><p>QR Code of this page</p></figcaption></figure>
 {% endtab %}
 {% endtabs %}
 

@@ -4,14 +4,15 @@ description: >-
   Foundation's operations.
 icon: file-plus-minus
 cover: >-
-  ../.gitbook/assets/[TIOF] Comms [P] 0000-00-00 TIOF Page Header References XXX
-  v1.png
+  ../../.gitbook/assets/[TIOF] Comms [P] 0000-00-00 TIOF Page Header References
+  XXX v1.png
 coverY: 0
 layout:
   width: default
   cover:
     visible: true
     size: hero
+    mask: none
   title:
     visible: true
   description:
@@ -27,6 +28,8 @@ layout:
   tags:
     visible: true
   actions:
+    visible: true
+  anchors:
     visible: true
 ---
 

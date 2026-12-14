@@ -3,7 +3,7 @@ description: v1.1
 noIndex: true
 icon: network-wired
 cover: >-
-  ../.gitbook/assets/[TIOF] Comms [P] 0000-00-00 TIOF - Page Header TechUp
+  ../../.gitbook/assets/[TIOF] Comms [P] 0000-00-00 TIOF - Page Header TechUp
   Community XXX v1.0.png
 coverY: 0
 layout:
@@ -11,6 +11,7 @@ layout:
   cover:
     visible: true
     size: hero
+    mask: none
   title:
     visible: true
   description:
@@ -26,6 +27,8 @@ layout:
   tags:
     visible: true
   actions:
+    visible: true
+  anchors:
     visible: true
 ---
 

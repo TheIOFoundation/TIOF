@@ -2,7 +2,7 @@
 description: Discover who are the architects of digital civilizations.
 icon: user-shield
 cover: >-
-  ../.gitbook/assets/[TIOF] Comms [P] 0000-00-00 TIOF Page Header NextGen XXX
+  ../../.gitbook/assets/[TIOF] Comms [P] 0000-00-00 TIOF Page Header NextGen XXX
   v1.png
 coverY: 0
 layout:
@@ -10,6 +10,7 @@ layout:
   cover:
     visible: true
     size: hero
+    mask: none
   title:
     visible: true
   description:
@@ -26,6 +27,8 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # NextGen Rights Defenders
@@ -40,7 +43,7 @@ layout:
 {% tab title="Share this page" %}
 Use this QR Code to quickly share this page.
 
-<figure><img src="../.gitbook/assets/[TIOF] Comms [P] TIOF Full Logo C T HiRes ENG v1.6 (1).png" alt="" width="375"><figcaption><p>QR Code of this page</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/[TIOF] Comms [P] TIOF Full Logo C T HiRes ENG v1.6 (1).png" alt="" width="375"><figcaption><p>QR Code of this page</p></figcaption></figure>
 {% endtab %}
 {% endtabs %}
 

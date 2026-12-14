@@ -17,7 +17,7 @@ icon: cabinet-filing
 {% tab title="Share this page" %}
 Use this QR Code to quickly share this page.
 
-<figure><img src="../.gitbook/assets/TIOFDocsTIOFsMediaArchive_4096x4096.png" alt="" width="375"><figcaption><p>QR Code of this page</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/TIOFDocsTIOFsMediaArchive_4096x4096.png" alt="" width="375"><figcaption><p>QR Code of this page</p></figcaption></figure>
 {% endtab %}
 {% endtabs %}
 
@@ -48,19 +48,19 @@ This section contains an archive of all media participations and mentions about 
 
 **A Penny For Your Bytes series**
 
-![](<../.gitbook/assets/\[TIOF] Comms \[P] A penny for your bytes series - Part I ENG v1.0.jpg>)
+![](<../../.gitbook/assets/\[TIOF] Comms \[P] A penny for your bytes series - Part I ENG v1.0.jpg>)
 
 {% embed url="https://www.digitalnewsasia.com/insights/penny-your-bytes-part-1-about-dcdr" %}
 
 **Part II**
 
-![](<../.gitbook/assets/\[TIOF] Comms \[P] A penny for your bytes series - Part II ENG v1.0 (2).jpg>)
+![](<../../.gitbook/assets/\[TIOF] Comms \[P] A penny for your bytes series - Part II ENG v1.0 (1).jpg>)
 
 {% embed url="https://www.digitalnewsasia.com/insights/penny-your-bytes-nature-data" %}
 
 **Part III**
 
-![](<../.gitbook/assets/\[TIOF] Comms \[P] A penny for your bytes series - Part III ENG v1.0.jpg>)
+![](<../../.gitbook/assets/\[TIOF] Comms \[P] A penny for your bytes series - Part III ENG v1.0.jpg>)
 
 
 
@@ -68,7 +68,7 @@ This section contains an archive of all media participations and mentions about 
 
 **Part IV**
 
-![](<../.gitbook/assets/\[TIOF] Comms \[P] A penny for your bytes series - Part IV ENG v1.0.jpg>)
+![](<../../.gitbook/assets/\[TIOF] Comms \[P] A penny for your bytes series - Part IV ENG v1.0.jpg>)
 
 
 
@@ -76,20 +76,20 @@ This section contains an archive of all media participations and mentions about 
 
 **Part V**
 
-![](<../.gitbook/assets/\[TIOF] Comms \[P] A penny for your bytes series - Part V ENG v1.0.jpg>)
+![](<../../.gitbook/assets/\[TIOF] Comms \[P] A penny for your bytes series - Part V ENG v1.0.jpg>)
 
 {% embed url="https://www.digitalnewsasia.com/insights/byte-your-thoughts-ditching-ethics-embracing-rights" %}
 
 **Part VI**
 
-![](<../.gitbook/assets/\[TIOF] Comms \[P] A penny for your bytes series - Part VI ENG v1.0.jpg>)
+![](<../../.gitbook/assets/\[TIOF] Comms \[P] A penny for your bytes series - Part VI ENG v1.0.jpg>)
 
 {% embed url="https://www.digitalnewsasia.com/insights/penny-your-bytes-shaping-tomorrow-today" %}
 
 **Part VII** \[TO BE PUBLISHED]
 
-![](<../.gitbook/assets/\[TIOF] Comms \[P] A penny for your bytes series - Part VII ENG v1.0.jpg>)
+![](<../../.gitbook/assets/\[TIOF] Comms \[P] A penny for your bytes series - Part VII ENG v1.0.jpg>)
 
 **Part VIII** \[TO BE PUBLISHED]
 
-![](<../.gitbook/assets/\[TIOF] Comms \[P] A penny for your bytes series - Part VIII ENG v1.0.jpg>)
+![](<../../.gitbook/assets/\[TIOF] Comms \[P] A penny for your bytes series - Part VIII ENG v1.0.jpg>)

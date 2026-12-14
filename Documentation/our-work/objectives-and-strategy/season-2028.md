@@ -4,8 +4,8 @@ hidden: true
 noIndex: true
 icon: pagelines
 cover: >-
-  ../../.gitbook/assets/[TIOF] Comms [P] 0000-00-00 TIOF Page Header Season XXX
-  v1.4.png
+  ../../../.gitbook/assets/[TIOF] Comms [P] 0000-00-00 TIOF Page Header Season
+  XXX v1.4.png
 coverY: 0
 layout:
   width: default

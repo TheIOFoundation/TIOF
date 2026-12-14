@@ -4,7 +4,7 @@ hidden: true
 noIndex: true
 icon: money-bill-transfer
 cover: >-
-  ../../../.gitbook/assets/[TIOF] Comms [P] 0000-00-00 TIOF - Page Header
+  ../../../../.gitbook/assets/[TIOF] Comms [P] 0000-00-00 TIOF - Page Header
   Refunds XXX v1.0.png
 coverY: 0
 layout:
@@ -12,6 +12,7 @@ layout:
   cover:
     visible: true
     size: hero
+    mask: none
   title:
     visible: true
   description:
@@ -28,6 +29,8 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # Refunds
@@ -42,7 +45,7 @@ layout:
 {% tab title="Share this page" %}
 Use this QR Code to quickly share this page.
 
-<figure><img src="../../../.gitbook/assets/[TION-MY] Comms [P] 0000-00-00 TION-MY QR Code Refund Information XXX v1.0.png" alt="" width="188"><figcaption><p>QR Code of this page</p></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/[TION-MY] Comms [P] 0000-00-00 TION-MY QR Code Refund Information XXX v1.0.png" alt="" width="188"><figcaption><p>QR Code of this page</p></figcaption></figure>
 {% endtab %}
 {% endtabs %}
 
